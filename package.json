@@ -4,7 +4,8 @@
   "description": "WIDEN K-Beauty SKU Intelligence Dashboard (정적 SPA, 빌드 없음)",
   "scripts": {
     "start": "python3 -m http.server 8000",
-    "test": "node tests/dashboard-static.test.mjs && node tests/data-contract.test.mjs",
-    "weekly": "node scripts/weekly-rollover.mjs"
+    "test": "node tests/dashboard-static.test.mjs && node tests/data-contract.test.mjs && python3 -B tests/market-replay.test.py",
+    "weekly": "node scripts/weekly-rollover.mjs",
+    "market": "python3 scripts/market-replay.py"
   }
 }
