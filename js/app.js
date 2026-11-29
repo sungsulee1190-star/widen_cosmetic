@@ -4,7 +4,7 @@
 
 // Router map
 const VIEW_RENDERERS = {
-  'view-overview': renderSalesBoard,
+  'view-overview': () => { renderWeeklyFront(); renderSalesBoard(); },
   'view-cockpit': () => typeof renderCockpitView === 'function' && renderCockpitView(),
   'view-sku': () => typeof renderSkuView === 'function' && renderSkuView(),
   'view-copycat': () => typeof renderCopycatView === 'function' && renderCopycatView(),
@@ -135,10 +135,7 @@ async function initApp() {
     footer.title = `업데이트: ${meta.updatedAt || '-'} · ${meta.updatedBy || ''}`;
   }
 
-  // Restore last view
-  let lastView = DEFAULT_VIEW;
-  try { lastView = localStorage.getItem('widen-last-view') || DEFAULT_VIEW; } catch (e) { /* ignore */ }
-  navigate(lastView);
+  navigate(DEFAULT_VIEW);
 }
 
 document.addEventListener('DOMContentLoaded', initApp);
