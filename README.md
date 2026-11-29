@@ -68,3 +68,12 @@ npm test
 - `docs/dev-log/` — 개발 로그, Codex 인수인계 노트
 - `docs/reference/` — 작업 원칙, 과거 작업 레퍼런스 HTML
 - `docs/archive/` — **현재 코드와 다른** 지난 v3 계획 문서 (보존용)
+
+## 10월 재현과 12월 운영
+
+로컬 서버에서 `/market-replay.html#oct`는 주차별 재현, `#dec`는 저장된 12월 선정과 업로드 대기 목록을 엽니다. 판매·조회·순위·검색 지표는 동일 출처와 동일 단위의 관측을 사용합니다. 소싱 및 개인 주문 기록은 해당 브라우저에만 저장됩니다.
+
+- `python3 scripts/qoo10-observe.py`는 현재 공개 페이지의 상품 링크와 키워드를 관측 시각과 함께 저장합니다. 접근 실패도 기록합니다. 링크 등장 순서는 판매 순위로 계산하지 않습니다.
+- 일본 Google Trends에서 단일 검색어의 일간 CSV를 내보낸 뒤 `python3 scripts/google-trends-weekly.py export.csv --keyword リップ --category 립`으로 완전한 월~일 평균을 생성합니다. SKU와 직접 연결되는 검색어에만 `--product Qoo10상품번호`를 추가합니다. 검색기간·비교군을 고정하고, 사후 복원 시점과 출처를 보존합니다.
+- `data/market/weekly.csv`에 중복 없이 관측을 추가합니다. search의 series는 검색어, QSM sales·views의 series는 상품번호입니다. rank는 동일 카테고리·출처의 상품 순위입니다. 관측이 없으면 행을 생략합니다. JP·KR 구분과 발표일을 보존하고 주간 판매/조회는 고객정보 없는 집계만 사용합니다. 네이버 및 Amazon 계정 자료는 별도 출처로 관리합니다.
+- `npm run market`으로 결과를 재생성합니다. 12월 대상 주의 월요일에 `python3 scripts/market-replay.py --freeze YYYY-MM-DD`로 직전 일요일 기준 선정을 한 번 저장합니다. 다음 주 관측 추가 후 같은 명령으로 결과를 갱신해도 기존 선정은 유지됩니다.

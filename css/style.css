@@ -1333,3 +1333,32 @@ label.checklist-item { cursor: pointer; }
   color: var(--accent-orange);
   border: 1px solid #fed7aa;
 }
+
+/* 수출 상황판 */
+.overview-head small { color: #50539a; font-weight: 700; }
+.overview-head h1 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.06em; }
+.overview-head p, .export-flow p, .flow-source { color: var(--text-secondary); }
+.overview-focus { margin: 1.5rem 0; padding: clamp(1.2rem, 3vw, 2.2rem); background: #222d4b; color: white; border-radius: 16px; }
+.overview-focus strong { color: #cad1ff; }
+.overview-focus h2 { margin: .6rem 0; }
+.overview-focus button { margin-top: 1rem; padding: .6rem 1rem; border: 0; border-radius: 6px; cursor: pointer; font-weight: 700; }
+.flow-title { font-size: 1.2rem; margin-bottom: .8rem; }
+.export-flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: .75rem; list-style: none; counter-reset: stage; }
+.export-flow li { background: white; border: 1px solid var(--border-default); border-radius: 10px; padding: 1rem; counter-increment: stage; }
+.export-flow .focus-stage { border: 2px solid #6366a8; }
+.export-flow h3::before { content: counter(stage, decimal-leading-zero) '  '; color: #686f8e; }
+.export-flow b { display: inline-block; margin: .6rem 0; color: #494c85; }
+.export-flow p { line-height: 1.6; }
+.export-flow button, .export-flow a { display: inline-block; margin-top: .7rem; padding: 0; background: none; border: 0; color: #424a95; text-decoration: underline; font: inherit; cursor: pointer; }
+.flow-source { margin-top: 1rem; font-size: .85rem; }
+#sales-board .overview-focus ul { padding-left: 1.3rem; margin: .7rem 0; }
+#sales-board .overview-focus li { margin-bottom: .65rem; }
+#sales-board .overview-focus li p { color: #d5def3; font-size: .9rem; }
+.sales-section { margin: 1rem 0; overflow-x: auto; }
+.sales-section p { margin: .6rem 0; }
+.sales-section table { width: 100%; border-collapse: collapse; }
+.sales-section th, .sales-section td { text-align: left; padding: .55rem; border-bottom: 1px solid var(--border-default); }
+.sales-section form { display: flex; align-items: end; gap: .7rem; flex-wrap: wrap; padding: .8rem 0; }
+.sales-section label { display: grid; gap: .25rem; max-width: 100%; }
+.sales-section input, .sales-section select, .sales-section button { padding: .45rem; max-width: 100%; border: 1px solid var(--border-hover); border-radius: 5px; background: white; color: var(--text-main); }
+.sales-section button, #sales-board summary { cursor: pointer; }

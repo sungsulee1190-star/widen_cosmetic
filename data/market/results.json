@@ -1,0 +1,429 @@
+{
+  "version": "2026-11-30.v1",
+  "replay": [
+    {
+      "end": "2026-10-04",
+      "nextStart": "2026-10-05",
+      "nextEnd": "2026-10-11",
+      "version": "2026-11-30.v1",
+      "emerging": [],
+      "leading": [],
+      "interest": [],
+      "strategies": {
+        "전년 시즌": [
+          {
+            "id": "1152979362",
+            "category": "립",
+            "rank": 1,
+            "name": "[Laka]マキシグレイヤーティント",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "1084533066",
+            "category": "아이",
+            "rank": 1,
+            "name": "[2ªN]ベターミーアイパレット",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "771776594",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ペリペラ]ピュアブラッシュドサンシャインチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          }
+        ],
+        "최근 상위": [
+          {
+            "id": "1135425455",
+            "category": "립",
+            "rank": 1,
+            "name": "[フィー] エアリーメイクセット",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          },
+          {
+            "id": "1084533066",
+            "category": "아이",
+            "rank": 1,
+            "name": "[2ªN]ベターミーアイパレット",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          },
+          {
+            "id": "1137112058",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ABOUT TONE]スキンレイヤーフィットチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          }
+        ],
+        "검색 급증": []
+      },
+      "scores": {
+        "전년 시즌": [
+          {},
+          {},
+          {}
+        ],
+        "최근 상위": [
+          {},
+          {},
+          {}
+        ],
+        "검색 급증": []
+      }
+    },
+    {
+      "end": "2026-10-11",
+      "nextStart": "2026-10-12",
+      "nextEnd": "2026-10-18",
+      "version": "2026-11-30.v1",
+      "emerging": [],
+      "leading": [],
+      "interest": [],
+      "strategies": {
+        "전년 시즌": [
+          {
+            "id": "1152979362",
+            "category": "립",
+            "rank": 1,
+            "name": "[Laka]マキシグレイヤーティント",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "1084533066",
+            "category": "아이",
+            "rank": 1,
+            "name": "[2ªN]ベターミーアイパレット",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "771776594",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ペリペラ]ピュアブラッシュドサンシャインチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          }
+        ],
+        "최근 상위": [
+          {
+            "id": "1135425455",
+            "category": "립",
+            "rank": 1,
+            "name": "[フィー] エアリーメイクセット",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          },
+          {
+            "id": "1084533066",
+            "category": "아이",
+            "rank": 1,
+            "name": "[2ªN]ベターミーアイパレット",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          },
+          {
+            "id": "1137112058",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ABOUT TONE]スキンレイヤーフィットチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          }
+        ],
+        "검색 급증": []
+      },
+      "scores": {
+        "전년 시즌": [
+          {},
+          {},
+          {}
+        ],
+        "최근 상위": [
+          {},
+          {},
+          {}
+        ],
+        "검색 급증": []
+      }
+    },
+    {
+      "end": "2026-10-18",
+      "nextStart": "2026-10-19",
+      "nextEnd": "2026-10-25",
+      "version": "2026-11-30.v1",
+      "emerging": [],
+      "leading": [],
+      "interest": [],
+      "strategies": {
+        "전년 시즌": [
+          {
+            "id": "1152979362",
+            "category": "립",
+            "rank": 1,
+            "name": "[Laka]マキシグレイヤーティント",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "1084533066",
+            "category": "아이",
+            "rank": 1,
+            "name": "[2ªN]ベターミーアイパレット",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "771776594",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ペリペラ]ピュアブラッシュドサンシャインチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          }
+        ],
+        "최근 상위": [
+          {
+            "id": "1135425455",
+            "category": "립",
+            "rank": 1,
+            "name": "[フィー] エアリーメイクセット",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          },
+          {
+            "id": "1084533066",
+            "category": "아이",
+            "rank": 1,
+            "name": "[2ªN]ベターミーアイパレット",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          },
+          {
+            "id": "1137112058",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ABOUT TONE]スキンレイヤーフィットチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000001010.000022933.html",
+            "reason": "2026-08 공식샵 판매수량 1위",
+            "published": "2026-09-28"
+          }
+        ],
+        "검색 급증": []
+      },
+      "scores": {
+        "전년 시즌": [
+          {},
+          {},
+          {}
+        ],
+        "최근 상위": [
+          {},
+          {},
+          {}
+        ],
+        "검색 급증": []
+      }
+    },
+    {
+      "end": "2026-10-25",
+      "nextStart": "2026-10-26",
+      "nextEnd": "2026-11-01",
+      "version": "2026-11-30.v1",
+      "emerging": [],
+      "leading": [],
+      "interest": [],
+      "strategies": {
+        "전년 시즌": [
+          {
+            "id": "1152979362",
+            "category": "립",
+            "rank": 1,
+            "name": "[Laka]マキシグレイヤーティント",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "1084533066",
+            "category": "아이",
+            "rank": 1,
+            "name": "[2ªN]ベターミーアイパレット",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          },
+          {
+            "id": "771776594",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ペリペラ]ピュアブラッシュドサンシャインチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000000867.000022933.html",
+            "reason": "2025-10 공식샵 판매수량 1위",
+            "published": "2025-11-26"
+          }
+        ],
+        "최근 상위": [
+          {
+            "id": "759725755",
+            "category": "립",
+            "rank": 1,
+            "name": "[ミルクタッチ]シルバーベールティッシュオフリップタトゥー",
+            "source": "https://prtimes.jp/main/html/rd/p/000001016.000022933.html",
+            "reason": "2026-09 공식샵 판매수량 1위",
+            "published": "2026-10-21"
+          },
+          {
+            "id": "838023080",
+            "category": "아이",
+            "rank": 1,
+            "name": "[トゥークールフォースクール]フロッタージュペンシル",
+            "source": "https://prtimes.jp/main/html/rd/p/000001016.000022933.html",
+            "reason": "2026-09 공식샵 판매수량 1위",
+            "published": "2026-10-21"
+          },
+          {
+            "id": "1008957532",
+            "category": "치크",
+            "rank": 1,
+            "name": "[2ªN]デュアルチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000001016.000022933.html",
+            "reason": "2026-09 공식샵 판매수량 1위",
+            "published": "2026-10-21"
+          }
+        ],
+        "검색 급증": []
+      },
+      "scores": {
+        "전년 시즌": [
+          {},
+          {},
+          {}
+        ],
+        "최근 상위": [
+          {},
+          {},
+          {}
+        ],
+        "검색 급증": []
+      }
+    }
+  ],
+  "live": [
+    {
+      "end": "2026-11-29",
+      "nextStart": "2026-11-30",
+      "nextEnd": "2026-12-06",
+      "version": "2026-11-30.v1",
+      "emerging": [],
+      "leading": [],
+      "interest": [],
+      "strategies": {
+        "전년 시즌": [
+          {
+            "id": "862805190",
+            "category": "립",
+            "rank": 1,
+            "name": "[ミルクタッチ]ジェリーフィットティンティッドグロウティント",
+            "source": "https://prtimes.jp/main/html/rd/p/000000884.000022933.html",
+            "reason": "2025-12 공식샵 판매수량 1위",
+            "published": "2026-01-28"
+          },
+          {
+            "id": "838023080",
+            "category": "아이",
+            "rank": 1,
+            "name": "[トゥークールフォースクール]フロッタージュペンシル",
+            "source": "https://prtimes.jp/main/html/rd/p/000000884.000022933.html",
+            "reason": "2025-12 공식샵 판매수량 1위",
+            "published": "2026-01-28"
+          },
+          {
+            "id": "1008957532",
+            "category": "치크",
+            "rank": 1,
+            "name": "[2ªN]デュアルチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000000884.000022933.html",
+            "reason": "2025-12 공식샵 판매수량 1위",
+            "published": "2026-01-28"
+          }
+        ],
+        "최근 상위": [
+          {
+            "id": "1217467118",
+            "category": "립",
+            "rank": 1,
+            "name": "[Laka]デビルメルティングリップ",
+            "source": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+            "reason": "2026-10 공식샵 판매수량 1위",
+            "published": "2026-11-26"
+          },
+          {
+            "id": "838023080",
+            "category": "아이",
+            "rank": 1,
+            "name": "[トゥークールフォースクール]フロッタージュペンシル",
+            "source": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+            "reason": "2026-10 공식샵 판매수량 1위",
+            "published": "2026-11-26"
+          },
+          {
+            "id": "1213614687",
+            "category": "치크",
+            "rank": 1,
+            "name": "[ミルクタッチ]デューイーフィットグロウセラムチーク",
+            "source": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+            "reason": "2026-10 공식샵 판매수량 1위",
+            "published": "2026-11-26"
+          }
+        ],
+        "검색 급증": []
+      },
+      "scores": {
+        "전년 시즌": [
+          {},
+          {},
+          {}
+        ],
+        "최근 상위": [
+          {},
+          {},
+          {}
+        ],
+        "검색 급증": []
+      }
+    }
+  ],
+  "latestCapture": {
+    "source": "https://www.qoo10.jp/gmkt.inc/mobile/bestsellers/default.aspx?group_code=12",
+    "observedAt": "2026-11-30T00:22:05+09:00",
+    "products": [],
+    "keywords": [],
+    "status": "missing"
+  }
+}
