@@ -4,6 +4,7 @@
 
 // Router map
 const VIEW_RENDERERS = {
+  'view-overview': renderSalesBoard,
   'view-cockpit': () => typeof renderCockpitView === 'function' && renderCockpitView(),
   'view-sku': () => typeof renderSkuView === 'function' && renderSkuView(),
   'view-copycat': () => typeof renderCopycatView === 'function' && renderCopycatView(),
@@ -14,7 +15,7 @@ const VIEW_RENDERERS = {
   'view-links': () => typeof renderLinksView === 'function' && renderLinksView(),
 };
 
-const DEFAULT_VIEW = 'view-cockpit';
+const DEFAULT_VIEW = 'view-overview';
 
 function navigate(viewId) {
   // 저장된 뷰 ID가 메뉴 개편 등으로 사라졌으면 빈 화면 대신 기본 화면으로
