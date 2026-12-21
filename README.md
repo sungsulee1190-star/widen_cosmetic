@@ -16,7 +16,7 @@ python3 -m http.server 8000
 
 ## 매주 데이터 업데이트
 
-매주 월요일 08:47(한국시간) 예약 작업이 `docs/WEEKLY_UPDATE.md` 절차대로 리서치해서 `data: <주차> 주간 업데이트` PR 을 올립니다. 리뷰 후 머지하세요.
+매주 월요일 08:47(한국시간) Orca의 위든 주간 갱신 작업이 이 Mac의 프로젝트에서 공개 자료를 확인하고 갱신 자료를 검사한 뒤 GitHub main에 반영합니다. 실패 내역은 Orca 실행 기록과 `data/market/observations/`에서 확인하세요.
 직접 할 때는 `npm run weekly`(롤오버) → 데이터 갱신 → `npm test`. 데이터 기준 주차는 첫 화면 제목 아래와 사이드바 하단에 표시됩니다.
 
 ## 테스트

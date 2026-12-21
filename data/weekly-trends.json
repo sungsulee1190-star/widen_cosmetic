@@ -1,134 +1,116 @@
 [
   {
-    "id": "trend-2026w46-1",
-    "name": "닥터레주올 어드밴스드 PDRN 리주버네이팅 립 세럼",
-    "brand": "Dr.Reju-All",
+    "id": "trend-2026w52-1",
+    "skuId": "sku-laka-devil-melting-lip",
+    "name": "라카 데빌 멜팅 립",
+    "brand": "Laka",
     "category": "립",
-    "imageUrl": "",
+    "imageUrl": "images/market/1217467118.jpg",
     "tags": [
-      "트렌드↗",
-      "PDRN",
-      "립세럼",
-      "립케어"
+      "일본 Qoo10",
+      "멜팅 립"
     ],
     "whyTrending": [
-      "Qoo10 2026년 9월 월간 코스메 랭킹(10/21 발표)에서 립크림·밤 부문 판매수량 1위",
-      "같은 부문 2위는 rom&nd 글래스팅 멜팅 밤, 3위는 Triden 립 에센스 세트 — 립 트리트먼트 수요가 상위권을 차지",
-      "성분 구성: PDRN 0.01%, 무수(anhydrous) 비끈적 텍스처, 마카다미아·미강유 (해외 리테일러 상품 페이지 기준)"
+      "일본 Qoo10 공식숍 10월 립 메이크업 판매수량 1위 · 12월 21일 뷰티 랭킹 노출",
+      "12월 21일 상품번호 1217467118 확인. 이번 주 판매량과 순위 변화는 미확인."
     ],
     "strengths": [
-      "PDRN 스킨케어 트렌드를 립케어로 확장한 포지셔닝",
-      "겨울 건조 시즌과 메가할(11월) 시기에 수요 부합",
-      "10ml 소형으로 배송비·재고 부담 낮음"
+      "색상 8종을 비교할 수 있습니다."
     ],
     "risks": [
-      "PDRN 함량(0.01%)·효능 표현은 일본 약기법상 광고 문구 제한 가능",
-      "공식 Qoo10 판매자와의 가격 경쟁(정식 입점 브랜드)",
-      "립 제품은 클레임(알레르기·사용기한) 대응 필요"
+      "일본 판매권과 배송비를 포함한 마진 확인 필요"
     ],
     "links": {
-      "qoo10": "https://www.qoo10.jp/s/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%83%AB%20PDRN%20%E3%83%AA%E3%83%83%E3%83%97%E3%82%BB%E3%83%A9%E3%83%A0"
+      "qoo10": "https://www.qoo10.jp/s/%E3%83%A9%E3%82%AB%20%E3%83%87%E3%83%93%E3%83%AB%E3%83%A1%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%83%E3%83%97",
+      "product": "https://www.qoo10.jp/g/1217467118"
     },
     "sources": [
       {
-        "title": "2026年9月Qoo10月間コスメランキング発表",
-        "url": "https://netshop.impress.co.jp/r/prtimes/items/000001016.000022933",
-        "date": "2026-10-21"
+        "title": "Qoo10 JP 뷰티 랭킹 · 상품 링크 200개 확인",
+        "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/?g=2",
+        "date": "2026-12-21"
       },
       {
-        "title": "DR.REJU-ALL Advanced PDRN Rejuvenating Lip Serum 10ml (LOOKFANTASTIC)",
-        "url": "https://www.lookfantastic.com/p/dr.reju-all-advanced-pdrn-rejuvenating-lip-serum-10ml/18050087/",
-        "date": "2026-11-12"
+        "title": "Qoo10 10월 공식숍 코스메 판매량",
+        "url": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+        "date": "2026-11-26"
       }
-    ],
-    "skuId": "sku-drrejuall-pdrn-lip-serum"
+    ]
   },
   {
-    "id": "trend-2026w46-2",
+    "id": "trend-2026w52-2",
+    "skuId": "sku-milktouch-silver-veil-lip-tattoo",
     "name": "밀크터치 실버 베일 티슈 오프 립 타투",
     "brand": "Milk Touch",
     "category": "립",
     "imageUrl": "",
     "tags": [
-      "트렌드↗",
-      "립타투",
-      "티슈오프",
-      "신제품"
+      "일본 Qoo10",
+      "립 타투"
     ],
     "whyTrending": [
-      "Qoo10 2026년 9월 월간 코스메 랭킹 립메이크 부문 판매수량 1위 (2위도 밀크터치 젤리핏 틴티드 글로우 틴트)",
-      "2026년 8월 1일 일본 발매된 신제품으로 약 2개월 만에 부문 1위 (maquia 브랜드 페이지)",
-      "메탈릭 레이어를 닦아내면 발색만 남는 티슈오프 방식, 6색 구성, 가격 1,760엔(세금 포함)"
+      "일본 Qoo10 공식숍 10월 립 메이크업 판매수량 4위 · 12월 21일 뷰티 랭킹 노출",
+      "12월 21일 상품번호 759725755 확인. 이번 주 판매량과 순위 변화는 미확인."
     ],
     "strengths": [
-      "신기한 사용법이라 SNS 영상 콘텐츠로 설명하기 쉬움",
-      "저가(1,760엔)로 메가할 쿠폰 시 충동구매 유도 쉬움",
-      "브랜드가 같은 부문 1·2위 동시 점유"
+      "티슈로 닦아내는 사용법과 6가지 색상을 보여줄 수 있습니다."
     ],
     "risks": [
-      "일본 법인(Coogee)이 이미 정식 유통, 병행 수입 시 가격·정품 인증 경쟁",
-      "립 틴트 레드오션, 신제품 사이클이 짧아 재고 소진 리스크",
-      "색상 6종 SKU 분산에 따른 재고 부담"
+      "일본 판매권과 배송비를 포함한 마진 확인 필요"
     ],
     "links": {
-      "qoo10": "https://www.qoo10.jp/s/%E3%83%9F%E3%83%AB%E3%82%AF%E3%82%BF%E3%83%83%E3%83%81%20%E3%83%AA%E3%83%83%E3%83%97%E3%82%BF%E3%83%88%E3%82%A5%E3%83%BC"
+      "qoo10": "https://www.qoo10.jp/s/%E3%83%9F%E3%83%AB%E3%82%AF%E3%82%BF%E3%83%83%E3%83%81%20%E3%83%AA%E3%83%83%E3%83%97%E3%82%BF%E3%83%88%E3%82%A5%E3%83%BC",
+      "product": "https://www.qoo10.jp/g/759725755"
     },
     "sources": [
       {
-        "title": "2026年9月Qoo10月間コスメランキング発表",
-        "url": "https://netshop.impress.co.jp/r/prtimes/items/000001016.000022933",
-        "date": "2026-10-21"
+        "title": "Qoo10 JP 뷰티 랭킹 · 상품 링크 200개 확인",
+        "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/?g=2",
+        "date": "2026-12-21"
       },
       {
-        "title": "milktouch(ミルクタッチ) 株式会社Coogee (maquia)",
-        "url": "https://maquia.hpplus.jp/cosme/178294/",
-        "date": "2026-08-01"
+        "title": "Qoo10 10월 공식숍 코스메 판매량",
+        "url": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+        "date": "2026-11-26"
       }
-    ],
-    "skuId": "sku-milktouch-silver-veil-lip-tattoo"
+    ]
   },
   {
-    "id": "trend-2026w46-3",
-    "name": "코스알엑스 RX 더 알파 알부틴 세럼",
-    "brand": "COSRX",
-    "category": "세럼/앰플",
+    "id": "trend-2026w52-3",
+    "skuId": "sku-drrejuall-pdrn-lip-serum",
+    "name": "닥터레주올 어드밴스드 PDRN 리주버네이팅 립 세럼",
+    "brand": "Dr.Reju-All",
+    "category": "립",
     "imageUrl": "",
     "tags": [
-      "트렌드↗",
-      "알파알부틴",
-      "미백",
-      "메가할"
+      "일본 Qoo10",
+      "립 세럼"
     ],
     "whyTrending": [
-      "Qoo10 MEGA BEAUTY AWARDS 2026 상반기(7월 발표) 종합 1위 (집계기간 2025/12/10~2026/6/11)",
-      "같은 어워드 2~4위도 한국 브랜드: Anua 비타민10 PORESTRIX 세럼, celimax THE VITA 레티놀 샷 타이트닝 부스터, APRILSKIN 히어로 쿠션",
-      "COSRX는 2021년부터 Qoo10 판매, 일본을 우선 시장으로 두고 현지 맞춤 제품 개발 계획 (fashionsnap)"
+      "일본 Qoo10 공식숍 9월 립크림·밤 판매수량 1위 · 12월 21일 뷰티 랭킹 노출",
+      "12월 21일 상품번호 1188495243 확인. 이번 주 판매량과 순위 변화는 미확인."
     ],
     "strengths": [
-      "어워드 엠블럼 효과로 전환율 상승 (엠블럼 수상 상품 평균 전환율 12.1%, fashionsnap)",
-      "환절기·연말 미백/잡티 케어 수요와 11월 메가할 시기 일치",
-      "남녀 불문 폭넓은 연령대 소구"
+      "립 케어 제품으로 색조 상품과 구분됩니다."
     ],
     "risks": [
-      "어워드 근거가 7월 기준이라 최근 4주 신호는 아님",
-      "COSRX 공식샵이 직접 판매, 가격·재고 경쟁 불리",
-      "미백·잡티 표현은 일본 약기법 표현 제한 주의"
+      "일본 판매권과 배송비를 포함한 마진 확인 필요"
     ],
     "links": {
-      "qoo10": "https://www.qoo10.jp/s/%E3%82%B3%E3%82%B9%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A8%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A2%E3%83%AB%E3%83%96%E3%83%81%E3%83%B3%20%E3%82%BB%E3%83%A9%E3%83%A0"
+      "qoo10": "https://www.qoo10.jp/s/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%83%AB%20PDRN%20%E3%83%AA%E3%83%83%E3%83%97%E3%82%BB%E3%83%A9%E3%83%A0",
+      "product": "https://www.qoo10.jp/g/1188495243"
     },
     "sources": [
       {
-        "title": "「Qoo10 MEGA BEAUTY AWARDS 2026 上半期」発表 (ecnomikata)",
-        "url": "https://ecnomikata.com/ecnews/51193/",
-        "date": "2026-07-27"
+        "title": "Qoo10 JP 뷰티 랭킹 · 상품 링크 200개 확인",
+        "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/?g=2",
+        "date": "2026-12-21"
       },
       {
-        "title": "Qoo10 mega beauty award 2026 July (FASHIONSNAP)",
-        "url": "https://www.fashionsnap.com/article/2026-08-12/qoo10-mega-beauty-award-26-july/",
-        "date": "2026-08-12"
+        "title": "Qoo10 9월 공식숍 코스메 판매량",
+        "url": "https://prtimes.jp/main/html/rd/p/000001016.000022933.html",
+        "date": "2026-10-21"
       }
-    ],
-    "skuId": "sku-cosrx-rx-alpha-arbutin-serum"
+    ]
   }
 ]

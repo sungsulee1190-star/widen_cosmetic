@@ -2,6 +2,10 @@ import importlib.util
 import json
 from pathlib import Path
 import unittest
+import shutil
+import subprocess
+import sys
+import tempfile
 
 spec=importlib.util.spec_from_file_location("replay",Path(__file__).resolve().parents[1]/"scripts/market-replay.py")
 m=importlib.util.module_from_spec(spec)
@@ -18,6 +22,27 @@ class MarketTests(unittest.TestCase):
                 self.assertIn(month,row["reason"])
                 self.assertLessEqual(row["published"],w["end"])
         self.assertEqual(plan["replay"][-1]["nextEnd"],"2026-11-01")
+
+    def test_new_year_without_seasonal_report(self):
+        week=m.run(reports,{},"2027-01-03","2027-01")
+        self.assertEqual(week["strategies"]["전년 시즌"],[])
+        self.assertTrue(week["strategies"]["최근 상위"])
+
+    def test_ranking_capture(self):
+        for html, expected in [('<a class="thmb" href="/item/test/123">',["123"]), ('<a href="/g/123">',[])]:
+            with tempfile.TemporaryDirectory() as temp:
+                root=Path(temp)
+                (root/"data/market").mkdir(parents=True)
+                (root/"scripts").mkdir()
+                script=shutil.copy(Path(m.__file__).with_name("qoo10-observe.py"),root/"scripts")
+                page=root/"ranking.html"
+                page.write_text(html)
+                result=subprocess.run([sys.executable,script,"--file",page],capture_output=True)
+                record=json.loads(next((root/"data/market/observations").glob("*.json")).read_text())
+                self.assertEqual(record["products"],expected)
+                self.assertEqual(result.returncode,0 if expected else 1)
+                if not expected:
+                    self.assertEqual(record["error"],"NoRankingLinks")
 
     def test_market_reentry(self):
         a,b=[next(r for r in reports if r["month"]==month) for month in ("2025-10","2026-10")]

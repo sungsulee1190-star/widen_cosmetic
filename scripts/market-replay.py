@@ -38,10 +38,14 @@ def index_observations(path):
 
 def run(reports, obs, end, target, frozen=None):
     known = [r for r in reports if r["published"] <= end]
-    seasonal = next(r for r in known if r["month"] == "2025-" + target[-2:])
+    prior = str(int(target[:4])-1) + target[4:]
+    seasonal = next((r for r in known if r["month"] == prior), None)
     latest = max(known, key=lambda r: r["month"])
     strategies = {}
     for label, report in [("전년 시즌", seasonal), ("최근 상위", latest)]:
+        if not report:
+            strategies[label] = []
+            continue
         strategies[label] = [dict(next(r for r in report["rows"] if r["category"] == c and r["rank"] == 1),
                                   source=report["source"], reason=report["month"] + " 공식샵 판매수량 1위",
                                   published=report["published"]) for c in CORE]
@@ -101,17 +105,22 @@ def run(reports, obs, end, target, frozen=None):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--observations",default=ROOT/"weekly.csv",help="Normalized weekly source CSV")
-    ap.add_argument("--freeze",help="Save a completed December selection by Sunday date")
+    ap.add_argument("--freeze",help="Save a completed weekly selection by Sunday date")
     args=ap.parse_args()
     reports=json.loads((ROOT/"rankings.json").read_text())
     obs=index_observations(args.observations)
     dates=["2026-10-04","2026-10-11","2026-10-18","2026-10-25"]
     replay=[run(reports,obs,d,"2026-10") for d in dates]
     live=[]
-    for d in ["2026-11-29","2026-12-06","2026-12-13","2026-12-20","2026-12-27"]:
+    cutoffs = {p.stem[len("selection-"):] for p in ROOT.glob("selection-????-??-??.json")}
+    if args.freeze:
+        if date.fromisoformat(args.freeze).weekday() != 6:
+            raise ValueError("Selection cutoff must be Sunday")
+        cutoffs.add(args.freeze)
+    for d in sorted(cutoffs):
         path=ROOT/("selection-"+d+".json")
         picks=json.loads(path.read_text()) if path.exists() else None
-        week=run(reports,obs,d,"2026-12",picks)
+        week=run(reports,obs,d,shift(d,1)[:7],picks)
         if args.freeze==d and picks is None:
             from datetime import datetime
             from zoneinfo import ZoneInfo

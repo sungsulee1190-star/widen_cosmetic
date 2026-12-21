@@ -2,165 +2,134 @@
   {
     "day": "mon",
     "dayLabel": "월",
-    "skuId": "sku-vt-riddle-shot-100",
-    "name": "VT 리들샷 100",
-    "brand": "VT Cosmetics",
-    "category": "세럼/앰플",
-    "imageUrl": "https://image.oliveyoung.co.kr/uploads/images/goods/400/10/0000/0020/A00000020964711ko.jpg",
-    "domesticPrice": 23000,
-    "domesticSource": "올리브영",
-    "qoo10Price": 3500,
-    "estimatedMargin": "5~10%",
-    "reason": "Qoo10 JP 검색량 1위, 틱톡 바이럴 지속 중",
+    "skuId": "sku-laka-devil-melting-lip",
+    "name": "라카 데빌 멜팅 립",
+    "brand": "Laka",
+    "category": "립",
+    "imageUrl": "images/market/1217467118.jpg",
+    "reason": "일본 Qoo10 공식숍 10월 립 메이크업 판매수량 1위 · 12월 21일 뷰티 랭킹 노출",
     "status": "upcoming",
     "links": {
-      "product": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000209647",
-      "qoo10Search": "https://www.qoo10.jp/s/VT+リドルショット",
-      "competitor": "https://www.qoo10.jp/s/VT+リドルショット+100"
+      "qoo10Search": "https://www.qoo10.jp/s/%E3%83%A9%E3%82%AB%20%E3%83%87%E3%83%93%E3%83%AB%E3%83%A1%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%83%E3%83%97"
     },
     "checklist": [
-      "제품 사진 촬영/수집",
-      "상세페이지 제작",
-      "가격/쿠폰 설정",
-      "Qoo10 등록"
+      "일본 판매권 확인",
+      "공급가와 배송비 확인",
+      "등록 전 검토 요청"
     ]
   },
   {
     "day": "tue",
     "dayLabel": "화",
-    "skuId": "sku-beauty-of-joseon-sunscreen",
-    "name": "조선미녀 맑은쌀 선크림",
-    "brand": "조선미녀",
-    "category": "선크림",
-    "imageUrl": "https://image.oliveyoung.co.kr/uploads/images/goods/400/10/0000/0019/A00000019847601ko.jpg",
-    "domesticPrice": 18000,
-    "domesticSource": "올리브영",
-    "qoo10Price": 2800,
-    "estimatedMargin": "5~10%",
-    "reason": "여름 시즌 선크림 수요 피크, Qoo10 JP 선크림 카테고리 상위 노출",
-    "status": "upcoming",
-    "links": {
-      "product": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000198476",
-      "qoo10Search": "https://www.qoo10.jp/s/ビューティーオブジョソン+日焼け止め",
-      "competitor": "https://www.qoo10.jp/s/韓国+日焼け止め"
-    },
-    "checklist": [
-      "제품 사진 촬영/수집",
-      "상세페이지 제작",
-      "가격/쿠폰 설정",
-      "Qoo10 등록"
-    ]
-  },
-  {
-    "day": "wed",
-    "dayLabel": "수",
-    "skuId": "sku-anua-heartleaf-77-toner",
-    "name": "아누아 어성초 77 수딩 토너",
-    "brand": "Anua",
-    "category": "토너",
-    "imageUrl": "https://image.oliveyoung.co.kr/uploads/images/goods/400/10/0000/0018/A00000018931204ko.jpg",
-    "domesticPrice": 25000,
-    "domesticSource": "올리브영",
-    "qoo10Price": 2500,
-    "estimatedMargin": "5~10%",
-    "reason": "여름 진정 토너 시즌 수요, 일본 @cosme 랭킹 상위",
-    "status": "upcoming",
-    "links": {
-      "product": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000189312",
-      "qoo10Search": "https://www.qoo10.jp/s/アヌア+ドクダミ+トナー",
-      "competitor": "https://www.qoo10.jp/s/韓国+トナー+鎮静"
-    },
-    "checklist": [
-      "제품 사진 촬영/수집",
-      "상세페이지 제작",
-      "가격/쿠폰 설정",
-      "Qoo10 등록"
-    ]
-  },
-  {
-    "day": "thu",
-    "dayLabel": "목",
-    "skuId": "sku-drrejuall-pdrn-lip-serum",
-    "name": "닥터레주올 어드밴스드 PDRN 리주버네이팅 립 세럼",
-    "brand": "Dr.Reju-All",
-    "category": "립",
-    "imageUrl": "",
-    "reason": "Qoo10 2026년 9월 월간 코스메 랭킹(10/21 발표)에서 립크림·밤 부문 판매수량 1위",
-    "status": "upcoming",
-    "links": {
-      "qoo10Search": "https://www.qoo10.jp/s/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%83%AB%20PDRN%20%E3%83%AA%E3%83%83%E3%83%97%E3%82%BB%E3%83%A9%E3%83%A0"
-    },
-    "checklist": [
-      "제품 사진 촬영/수집",
-      "상세페이지 제작",
-      "가격/쿠폰 설정",
-      "Qoo10 등록"
-    ]
-  },
-  {
-    "day": "fri",
-    "dayLabel": "금",
     "skuId": "sku-milktouch-silver-veil-lip-tattoo",
     "name": "밀크터치 실버 베일 티슈 오프 립 타투",
     "brand": "Milk Touch",
     "category": "립",
     "imageUrl": "",
-    "reason": "Qoo10 2026년 9월 월간 코스메 랭킹 립메이크 부문 판매수량 1위 (2위도 밀크터치 젤리핏 틴티드 글로우 틴트)",
+    "reason": "일본 Qoo10 공식숍 10월 립 메이크업 판매수량 4위 · 12월 21일 뷰티 랭킹 노출",
     "status": "upcoming",
     "links": {
       "qoo10Search": "https://www.qoo10.jp/s/%E3%83%9F%E3%83%AB%E3%82%AF%E3%82%BF%E3%83%83%E3%83%81%20%E3%83%AA%E3%83%83%E3%83%97%E3%82%BF%E3%83%88%E3%82%A5%E3%83%BC"
     },
     "checklist": [
-      "제품 사진 촬영/수집",
-      "상세페이지 제작",
-      "가격/쿠폰 설정",
-      "Qoo10 등록"
+      "일본 판매권 확인",
+      "공급가와 배송비 확인",
+      "등록 전 검토 요청"
+    ]
+  },
+  {
+    "day": "wed",
+    "dayLabel": "수",
+    "skuId": "sku-drrejuall-pdrn-lip-serum",
+    "name": "닥터레주올 어드밴스드 PDRN 리주버네이팅 립 세럼",
+    "brand": "Dr.Reju-All",
+    "category": "립",
+    "imageUrl": "",
+    "reason": "일본 Qoo10 공식숍 9월 립크림·밤 판매수량 1위 · 12월 21일 뷰티 랭킹 노출",
+    "status": "upcoming",
+    "links": {
+      "qoo10Search": "https://www.qoo10.jp/s/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%83%AB%20PDRN%20%E3%83%AA%E3%83%83%E3%83%97%E3%82%BB%E3%83%A9%E3%83%A0"
+    },
+    "checklist": [
+      "일본 판매권 확인",
+      "공급가와 배송비 확인",
+      "등록 전 검토 요청"
+    ]
+  },
+  {
+    "day": "thu",
+    "dayLabel": "목",
+    "skuId": "sku-tirtir-mask-fit-red-cushion",
+    "name": "티르티르 마스크 핏 레드 쿠션",
+    "brand": "TIRTIR",
+    "category": "베이스",
+    "imageUrl": "",
+    "reason": "하라주쿠 팝업 참여 브랜드의 쿠션 색상 비교",
+    "status": "upcoming",
+    "links": {
+      "qoo10Search": "https://www.qoo10.jp/s/ティルティル+マスクフィット+クッション"
+    },
+    "checklist": [
+      "일본 판매권 확인",
+      "공급가와 배송비 확인",
+      "등록 전 검토 요청"
+    ]
+  },
+  {
+    "day": "fri",
+    "dayLabel": "금",
+    "skuId": "sku-beauty-of-joseon-sunscreen",
+    "name": "조선미녀 맑은쌀 선크림",
+    "brand": "조선미녀",
+    "category": "선크림",
+    "imageUrl": "",
+    "reason": "팝업 참여 브랜드의 선크림 국내 공급가 확인",
+    "status": "upcoming",
+    "links": {
+      "qoo10Search": "https://www.qoo10.jp/s/ビューティーオブジョソン+日焼け止め"
+    },
+    "checklist": [
+      "일본 판매권 확인",
+      "공급가와 배송비 확인",
+      "등록 전 검토 요청"
     ]
   },
   {
     "day": "sat",
     "dayLabel": "토",
-    "skuId": "sku-cosrx-rx-alpha-arbutin-serum",
-    "name": "코스알엑스 RX 더 알파 알부틴 세럼",
-    "brand": "COSRX",
-    "category": "세럼/앰플",
+    "skuId": "sku-anua-heartleaf-77-toner",
+    "name": "아누아 어성초 77 수딩 토너",
+    "brand": "Anua",
+    "category": "토너",
     "imageUrl": "",
-    "reason": "Qoo10 MEGA BEAUTY AWARDS 2026 상반기(7월 발표) 종합 1위 (집계기간 2025/12/10~2026/6/11)",
+    "reason": "어성초 토너 단품과 세트의 배송비 비교",
     "status": "upcoming",
     "links": {
-      "qoo10Search": "https://www.qoo10.jp/s/%E3%82%B3%E3%82%B9%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A8%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A2%E3%83%AB%E3%83%96%E3%83%81%E3%83%B3%20%E3%82%BB%E3%83%A9%E3%83%A0"
+      "qoo10Search": "https://www.qoo10.jp/s/アヌア+ドクダミ+トナー"
     },
     "checklist": [
-      "제품 사진 촬영/수집",
-      "상세페이지 제작",
-      "가격/쿠폰 설정",
-      "Qoo10 등록"
+      "일본 판매권 확인",
+      "공급가와 배송비 확인",
+      "등록 전 검토 요청"
     ]
   },
   {
     "day": "sun",
     "dayLabel": "일",
-    "skuId": "sku-cosrx-snail-96-essence",
-    "name": "COSRX 스네일 96 뮤신 에센스",
-    "brand": "COSRX",
-    "category": "에센스",
-    "imageUrl": "https://image.oliveyoung.co.kr/uploads/images/goods/400/10/0000/0014/A00000014553107ko.jpg",
-    "domesticPrice": 16000,
-    "domesticSource": "올리브영",
-    "qoo10Price": 2500,
-    "estimatedMargin": "8~12%",
-    "reason": "글로벌 스테디셀러, 아마존 US 1위 경력으로 일본에서도 인지도 높음",
+    "skuId": "sku-vt-riddle-shot-100",
+    "name": "VT 리들샷 100",
+    "brand": "VT Cosmetics",
+    "category": "세럼/앰플",
+    "imageUrl": "",
+    "reason": "기존 리들샷 후보의 연말 출고일 재확인",
     "status": "upcoming",
     "links": {
-      "product": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000145531",
-      "qoo10Search": "https://www.qoo10.jp/s/COSRX+カタツムリ+エッセンス",
-      "competitor": "https://www.qoo10.jp/s/COSRX+韓国コスメ"
+      "qoo10Search": "https://www.qoo10.jp/s/VT+リドルショット"
     },
     "checklist": [
-      "제품 사진 촬영/수집",
-      "상세페이지 제작",
-      "가격/쿠폰 설정",
-      "Qoo10 등록"
+      "일본 판매권 확인",
+      "공급가와 배송비 확인",
+      "등록 전 검토 요청"
     ]
   }
 ]

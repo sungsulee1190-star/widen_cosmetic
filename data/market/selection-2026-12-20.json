@@ -1,0 +1,61 @@
+{
+  "전년 시즌": [
+    {
+      "id": "862805190",
+      "category": "립",
+      "rank": 1,
+      "name": "[ミルクタッチ]ジェリーフィットティンティッドグロウティント",
+      "source": "https://prtimes.jp/main/html/rd/p/000000884.000022933.html",
+      "reason": "2025-12 공식샵 판매수량 1위",
+      "published": "2026-01-28"
+    },
+    {
+      "id": "838023080",
+      "category": "아이",
+      "rank": 1,
+      "name": "[トゥークールフォースクール]フロッタージュペンシル",
+      "source": "https://prtimes.jp/main/html/rd/p/000000884.000022933.html",
+      "reason": "2025-12 공식샵 판매수량 1위",
+      "published": "2026-01-28"
+    },
+    {
+      "id": "1008957532",
+      "category": "치크",
+      "rank": 1,
+      "name": "[2ªN]デュアルチーク",
+      "source": "https://prtimes.jp/main/html/rd/p/000000884.000022933.html",
+      "reason": "2025-12 공식샵 판매수량 1위",
+      "published": "2026-01-28"
+    }
+  ],
+  "최근 상위": [
+    {
+      "id": "1217467118",
+      "category": "립",
+      "rank": 1,
+      "name": "[Laka]デビルメルティングリップ",
+      "source": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+      "reason": "2026-10 공식샵 판매수량 1위",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "838023080",
+      "category": "아이",
+      "rank": 1,
+      "name": "[トゥークールフォースクール]フロッタージュペンシル",
+      "source": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+      "reason": "2026-10 공식샵 판매수량 1위",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "1213614687",
+      "category": "치크",
+      "rank": 1,
+      "name": "[ミルクタッチ]デューイーフィットグロウセラムチーク",
+      "source": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+      "reason": "2026-10 공식샵 판매수량 1위",
+      "published": "2026-11-26"
+    }
+  ],
+  "검색 급증": []
+}
