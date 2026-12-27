@@ -1,14 +1,14 @@
 {
   "_note": "주간 데이터 기준 정보. scripts/weekly-rollover.mjs 가 매주 갱신합니다. 직접 고칠 필요 없음.",
-  "week": "2026-W52",
-  "weekStart": "2026-12-21",
-  "updatedAt": "2026-12-21",
-  "updatedBy": "Codex · Qoo10 JP 공개 랭킹과 공식 발표 대조",
+  "week": "2026-W53",
+  "weekStart": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "updatedBy": "Orca · 일본 Qoo10 상품번호와 공식숍 월간 판매수량 대조",
   "sources": [
     {
-      "title": "Qoo10 JP 뷰티 랭킹 · 상품 링크 200개 확인",
+      "title": "Qoo10 JP 뷰티 랭킹 · 200개 상품 링크",
       "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/?g=2",
-      "date": "2026-12-21"
+      "date": "2026-12-28"
     },
     {
       "title": "Qoo10 10월 공식숍 코스메 판매량",
@@ -16,40 +16,16 @@
       "date": "2026-11-26"
     },
     {
-      "title": "Qoo10 9월 공식숍 코스메 판매량",
-      "url": "https://prtimes.jp/main/html/rd/p/000001016.000022933.html",
-      "date": "2026-10-21"
+      "title": "Qoo10 JP 상품번호 관측 기록 2026-12-21",
+      "url": "https://raw.githubusercontent.com/sungsulee1190-star/widen_cosmetic/main/data/market/observations/20261221-172343.json",
+      "date": "2026-12-21"
     },
     {
-      "title": "Goodai Global Japan 하라주쿠 합동 팝업 공지",
-      "url": "https://prtimes.jp/main/html/rd/p/000000090.000127171.html",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "WWD Japan - Qoo10 MEGA BEAUTY AWARDS 2025 (초개최, 종합 TOP10)",
-      "url": "https://www.wwdjapan.com/articles/2288785",
-      "date": "2025-12-30",
-      "usedFor": "lastYear"
-    },
-    {
-      "title": "2025年11月 Qoo10月間コスメランキング (패드/립/아이섀도/치크 TOP5)",
-      "url": "https://www.value-press.com/pressrelease/367103",
-      "date": "2025-12-19",
-      "usedFor": "lastYear"
-    },
-    {
-      "title": "2025年12月 Qoo10月間コスメランキング (세럼/립/아이섀도/치크 TOP5)",
-      "url": "https://www.value-press.com/pressrelease/368710",
-      "date": "2026-01-28",
-      "usedFor": "upcoming"
-    },
-    {
-      "title": "maquia - メガ割おすすめ 2025年冬 (2025년 11월 메가와리 일정 11/21~12/3)",
-      "url": "https://maquia.hpplus.jp/blog/senna1_maquia/114264/",
-      "date": "2025-11-21",
-      "usedFor": "upcoming"
+      "title": "Qoo10 JP 상품번호 관측 기록 2026-12-28",
+      "url": "https://raw.githubusercontent.com/sungsulee1190-star/widen_cosmetic/main/data/market/observations/20261228-084756.json",
+      "date": "2026-12-28"
     }
   ],
   "researchPending": false,
-  "previousWeek": "2026-W46"
+  "previousWeek": "2026-W52"
 }

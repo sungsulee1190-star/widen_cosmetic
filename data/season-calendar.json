@@ -5,14 +5,14 @@
     "categories": [
       {
         "icon": "💄",
-        "name": "립 메이크업과 립 케어",
-        "metric": "랭킹 노출",
+        "name": "립 틴트와 립 타투",
+        "metric": "두 날짜 모두 노출",
         "direction": "stable"
       },
       {
-        "icon": "🧴",
-        "name": "쿠션과 선크림",
-        "metric": "팝업 참여 브랜드",
+        "icon": "🎨",
+        "name": "치크",
+        "metric": "두 날짜 모두 노출",
         "direction": "stable"
       }
     ],
@@ -20,7 +20,7 @@
       "naverDatalab": "https://datalab.naver.com/keyword/trendSearch.naver",
       "googleTrends": "https://trends.google.com/trends/explore?geo=JP&q=韓国コスメ"
     },
-    "basis": "12월 21일 일본 Qoo10 뷰티 랭킹과 하라주쿠 팝업 공지 기준. 12월 판매량 변화는 미확인."
+    "basis": "일본 Qoo10 뷰티 랭킹 12월 21일·28일 관측 기준. 연초 수요는 1월 첫 관측 이후 재검토합니다."
   },
   "upcoming": {
     "period": "12월~1월",
@@ -83,6 +83,26 @@
   },
   "sources": [
     {
+      "title": "Qoo10 JP 뷰티 랭킹 · 200개 상품 링크",
+      "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/?g=2",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Qoo10 10월 공식숍 코스메 판매량",
+      "url": "https://prtimes.jp/main/html/rd/p/000001028.000022933.html",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Qoo10 JP 상품번호 관측 기록 2026-12-21",
+      "url": "https://raw.githubusercontent.com/sungsulee1190-star/widen_cosmetic/main/data/market/observations/20261221-172343.json",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Qoo10 JP 상품번호 관측 기록 2026-12-28",
+      "url": "https://raw.githubusercontent.com/sungsulee1190-star/widen_cosmetic/main/data/market/observations/20261228-084756.json",
+      "date": "2026-12-28"
+    },
+    {
       "title": "Qoo10 JP 뷰티 랭킹 · 상품 링크 200개 확인",
       "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/?g=2",
       "date": "2026-12-21"
@@ -117,5 +137,5 @@
       "usedFor": "upcoming"
     }
   ],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-28"
 }
